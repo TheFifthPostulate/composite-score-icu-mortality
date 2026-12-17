@@ -44,7 +44,7 @@ openly licensed eICU-CRD demo (Open Database License). A dagger marks a channel 
 here urine output rate and temperature. The evidence of those channels rests on extrapolation of the fitted functions, and temperature
 carries a wide band.
 
-![High-risk patient card](paper/figs/F14_patient_card_high.png)
+![High-risk patient card](paper/figs/F14_patient_card_high_1.png)
 
 ## Data access and use of large language models
 
