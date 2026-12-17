@@ -58,9 +58,7 @@ network transfer of the data at the tool boundary. The declarations of the paper
 
 ## Repository layout
 
-The pipeline is implemented in R as a graph of targets, and the application to the test set and to eICU is carried out by runners that
-read a frozen bundle of parameters and fit nothing. The analyses beyond the pipeline are scripts under `tests/`, each of which writes its
-own run folder, and `run/reproduce.R` runs the whole analysis in the order of the paper.
+The training pipeline is written in R with the targets package. Training on MIMIC-IV saves everything needed to score a new stay in one file, bundle.qs2: the parameters of the random-variable models, the fitted channel models, the cut points of the reference strata, the XGBoost comparators, and the recalibration of APACHE II and SOFA. The scripts for the MIMIC-IV test set and for eICU load this file and compute the scores without refitting any model. The other analyses, including the explainable boosting machine and the joint GAM, are scripts under tests/ and python/. Each analysis writes its own run folder, and run/reproduce.R runs the whole analysis in the order of the paper.
 
 | Path | Contents |
 |---|---|
